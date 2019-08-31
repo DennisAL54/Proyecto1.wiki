@@ -1,1 +1,1 @@
-* Sabado 31 de agosto: Se crean las features e historias de usuario.
+* Sábado 31 de agosto: Se crean las features e historias de usuario. Se dividen ademas las historias en tareas
