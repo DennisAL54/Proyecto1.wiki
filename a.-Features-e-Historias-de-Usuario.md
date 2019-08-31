@@ -13,6 +13,12 @@
 
 ## Features
 
-### Interfaz Gráfica
+### Ventana Principal
+1 y 2
+### Drag and Drop
+3, 4 y 5
+### Conexion de compuertas
+6, 7, 8, 9, 10, 11 y 12
+
 
 
