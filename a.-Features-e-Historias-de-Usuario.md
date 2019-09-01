@@ -9,7 +9,6 @@
 9. Como usuario quiero visualizar el resultado de conectar las compuertas mediante una tabla de verdad
 10. Como usuario quiero poder crear un escenario personalizado
 11. Como usuario quiero poder crear una compuerta personalizada para la paleta de compuertas
-12. Como usuario quiero poder manejar las conexiones con las compuertas por medio de una lista
 
 ## Features
 
@@ -18,7 +17,7 @@
 ### Drag and Drop
 3, 4 y 5
 ### Conexion de compuertas
-6, 7, 8, 9, 10, 11 y 12
+6, 7, 8, 9, 10, 11
 
 
 
