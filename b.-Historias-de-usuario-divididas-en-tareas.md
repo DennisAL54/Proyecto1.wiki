@@ -1,5 +1,6 @@
 1. Como usuario quiero poder ver la interfaz
 * Mostrar ventana
+* Crear lista enlazada
 * Mostrar Paleta
 * Nombrar Ventana
 * Dividir entre paleta y ventana
@@ -17,10 +18,12 @@
 5. Como usuario quiero poder poner un elemento en la pantalla
 * Habilitar solo los espacios de la pantalla para insertar (paleta y pantalla principal)
 * Pegar el ítem en un campo no ocupado
+* Añadir entradas a la lista
 6. Como usuario quiero poder conectar 2 compuertas lógicas
 * Comprobar que haya un elemento en pantalla
 * Comprobar las coordenadas de entradas y salidas
 * Realizar la conexión mediante un cable
+* Conectar los nodos en la lista enlazada
 7. Como usuario quiero poder darles nombre a entradas y salidas
 * Añadir espacio para texto en las salidas y entradas
 * No permitir nombres repetidos
@@ -39,7 +42,3 @@
 * Definir un sprite genérico para los casos personalizados
 * Pedirle al usuario determinar el valor de verdad que quiere como entradas y salidas
 * Agregar el sprite a la paleta
-12. Como usuario quiero poder manejar las conexiones con las compuertas por medio de una lista
-* Crear una lista enlazada
-* Agregar los datos a los nodos
-* Crear conexiones entre los nodos dependiendo de hacia donde apunte la salida del elemento
