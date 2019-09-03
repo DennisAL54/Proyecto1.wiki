@@ -1,1 +1,1 @@
-https://github.com/DennisAL54/Proyecto1/blob/master/DiagramaClases.jpg
+![](https://github.com/DennisAL54/Proyecto1/blob/master/DiagramaClases.jpg)
