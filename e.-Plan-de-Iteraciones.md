@@ -1,4 +1,4 @@
-## First System Span
+## First System Span (Domingo 15 de septiembre)
 
 * Mostrar ventana
 * Crear lista enlazada
@@ -21,7 +21,7 @@
 * Realizar la conexión mediante un cable
 * Conectar los nodos en la lista enlazada
 
-## Segunda Iteración
+## Segunda Iteración (Jueves 19 de septiembre)
 
 * Añadir espacio para texto en las salidas y entradas
 * No permitir nombres repetidos
@@ -29,7 +29,7 @@
 * Añadir cada resultado a una tabla
 * Mostrar la tabla
 
-## Tercera Iteración
+## Tercera Iteración (Lunes 23 de septiembre)
 
 * Asignarle un color aleatorio a las lineas
 * No permitir colores repetidos
